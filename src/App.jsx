@@ -50,9 +50,9 @@ export default function App() {
     </h2>
 
     {[ 
-      "I’m an Analyst–Strategist who turns messy data into clear decisions and strategy into measurable impact. Across FMCG, SaaS, and fintech, I’ve delivered outcomes like 40% sales uplift, £50k annual cost savings, and 25% efficiency gains using SQL, Power BI, Tableau, Excel, R, and Python. I bring structured problem-solving, strong stakeholder management, and insight-led execution to build solutions that scale.",
-      "I’m currently targeting Data Analyst, Business Analyst, and Strategy Consulting roles, and I’m open to working across any industry where data-driven thinking can improve performance, products, and outcomes.",
-      "Guided by efficiency, empathy, and emotional intelligence, I approach every challenge as an opportunity to optimise processes, empower others, and deliver outcomes that create lasting value."
+      "I’m an Analyst–Strategist who translates complex, ambiguous data into actionable insights and business decisions. With experience across Retail, SaaS, and Fintech, I’ve delivered measurable impacts including driving 40% sales growth, and £50k cost savings through advanced analytics, data modelling, and data-driven problem solving using SQL, Power BI, Advanced Excel, and R programming.",
+      "I bring a consulting mindset grounded in structured business problem-solving, stakeholder management, and hypothesis-driven analysis. I’ve worked on end-to-end project delivery, identifying business problems, conducting quantitative and qualitative analysis, and translating findings into scalable, strategic recommendations that drive performance and operational excellence.",
+      "I’m currently seeking roles in data, strategy, and management consulting, particularly Analyst or Associate positions, where I can apply data-driven thinking to solve complex business challenges, optimize products and processes, and deliver high-impact, client-focused solutions across industries."
     ].map((text, i) => (
       <motion.p
         key={i}
@@ -84,17 +84,19 @@ export default function App() {
             role: "Marketing Analyst",
             date: "Jan 2025 – Present",
             bullets: [
-              "⟡ Conducted consumer behaviour and sales analysis across 20,000+ activation points, uncovering geographic and behavioural patterns that refined sampling strategy and drove a 40% uplift in event-based SKU sales across priority locations.",
-              "⟡ Built automated performance dashboards to visualise real-time marketing KPIs, reducing manual reporting time by 30% and enabling field and brand teams to make faster, evidence-led trade and activation decisions.",
+              "⟡ Diagnosed underperformance in product portfolio through structured analysis of 20,000+ activation data points and 1,000+ consumer interactions, delivering recommendations that improved ROI by 18%.",
+              "⟡ Led end-to-end analysis of 5 go-to-market campaigns, evaluating channel effectiveness and customer response to optimise channel mix and campaign efficiency by 22%.",
+              "⟡ Conducted root-cause analysis across 4 distribution channels, synthesising pricing, consumer, and campaign data to inform channel prioritisation during leadership reviews.",
             ],
           },
           {
             company: "Leania.ai",
-            role: "Business Analyst",
+            role: "Data Consultant",
             date: "May 2024 – Aug 2024",
             bullets: [
-              "⟡ Applied SQL and R to mine insurance workflow data and support AI-led automation, improving model governance and delivering a 25% uplift in operational efficiency across key underwriting and back-office processes.",
-              "⟡ Designed executive-facing Power BI dashboards to evaluate RPA cost–benefit performance, supporting £50,000 in projected annual savings and a 67% uplift in client satisfaction through clear, strategic data storytelling.",
+              "⟡ Conducted market and competitive analysis across UK insurance and fintech sectors, benchmarking 15+ Robotic Process Automation platforms to identify adoption barriers and inform product positioning strategy.",
+              "⟡ Performed market sizing and pricing analysis for automation solutions, evaluating demand potential and pricing models to support commercial strategy recommendations.",
+              "⟡ Evaluated 4 automation initiatives using process mapping and cost-benefit analysis, identifying opportunities projected to deliver £50k annual savings, while analysing workflows to identify process improvements reducing manual effort by 40%.",
             ],
           },
           {
@@ -102,8 +104,8 @@ export default function App() {
             role: "Strategy Consultant",
             date: "Dec 2022 – Mar 2023",
             bullets: [
-              "⟡ Led cross-functional performance analysis for nine client portfolios, using KPI dashboards and diagnostic analytics to identify bottlenecks that drove an average 20% improvement in operational outcomes and a 250% increase in engagement metrics.",
-              "⟡ Delivered regression-based performance models and reporting packs that strengthened leadership decision-making, embedding a culture of data-driven planning and continuous improvement within client teams.",
+              "⟡ Spearheaded market entry and growth strategies for 9+ client accounts, conducting competitive benchmarking and market research to improve client performance by 20%.",
+              "⟡ Managed 2 cross-functional consulting teams across multiple projects, coordinating deliverables, tracking performance KPIs, and engaging with stakeholders across local and international clients, driving business engagement by 250%.",
             ],
           },
         ].map((job, index) => {
@@ -177,20 +179,20 @@ export default function App() {
     <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 [perspective:1200px]">
       {[
         {
-          title: "The Human Side of Hybrid Working",
+          title: "Hybrid Workforce Analytics",
           description:
             "A strategic research study exploring how hybrid work shapes productivity, flexibility, and employee well-being. Combined regression analysis with qualitative insights to design actionable strategies for sustainable hybrid transformation.",
           link: "https://drive.google.com/file/d/1mYAgHvK9TBh_-2E8VKwLYjNVS_SJxxQS/view",
         },
         {
           title:
-            "Estimating the Proportion of Juvenile Suicide Attempts using Randomised Response Technique",
+            "Sentiment and Behavioural Analytics using Randomized Response Technique",
           description:
             "A statistical research project comparing Direct Survey Method and RRT to estimate sensitive behavioural proportions. Demonstrated rigour in applied statistics, ethical data analysis, and model validation for real-world inference.",
           link: "https://drive.google.com/file/d/1A7HtagnE7gi5dyqa0_JWJKR2izsUTdiG/view?usp=sharing",
         },
         {
-          title: "London Bus Safety",
+          title: "Tableau Dashboard Development",
           description:
             "Developed a live Tableau dashboard analysing accident trends across London bus routes. Identified borough-level risks and peak time periods to support data-informed urban safety interventions.",
           link: "https://public.tableau.com/app/profile/rajnandini3159/viz/DataVizwithTableau_16784621573440/Dashboard1",
@@ -369,14 +371,13 @@ export default function App() {
         <ul className="list-disc ml-6 space-y-1 text-sm text-gray-200 text-left sm:text-justify">
           <li>SQL</li>
           <li>Advanced Excel</li>
-          <li>Power BI</li>
-          <li>Tableau</li>
+          <li>Power BI/Tableau</li>
           <li>R Programming</li>
-          <li>Python</li>
-          <li>Statistical Modelling</li>
-          <li>Forecasting</li>
+          <li>Market Research</li>
+          <li>KPI Analysis</li>
           <li>Data Visualization</li>
-          <li>Dashboard Development</li>
+          <li>Agentic AI</li>
+          <li>Workflow Automation</li>
         </ul>
       </motion.div>
 
@@ -386,37 +387,22 @@ export default function App() {
       </div>
 
       {/* RIGHT COLUMN */}
-      <div className="space-y-6">
-        {/* BUSINESS & STRATEGY */}
-        <motion.div
-          whileHover={{ scale: 1.02 }}
-          className="bg-gradient-to-tr from-gray-800/80 to-gray-900/70 border border-purple-500/40 rounded-2xl p-6 shadow-lg backdrop-blur-md transition duration-300"
-        >
-          <h3 className="text-lg font-semibold text-purple-400 mb-4">
-            Business & Strategy
-          </h3>
-          <ul className="list-disc ml-6 space-y-1 text-sm text-gray-200 text-left sm:text-justify">
-            <li>Project Management</li>
-            <li>Business Strategy</li>
-            <li>Change Management</li>
-          </ul>
-        </motion.div>
-
-        {/* TECHNOLOGY & TRANSFORMATION */}
-        <motion.div
-          whileHover={{ scale: 1.02 }}
-          className="bg-gradient-to-tr from-gray-800/80 to-gray-900/70 border border-teal-500/40 rounded-2xl p-6 shadow-lg backdrop-blur-md transition duration-300"
-        >
-          <h3 className="text-lg font-semibold text-teal-400 mb-4">
-            Technology & Transformation
-          </h3>
-          <ul className="list-disc ml-6 space-y-1 text-sm text-gray-200 text-left sm:text-justify">
-            <li>Artificial Intelligence</li>
-            <li>Product Management</li>
-            <li>Digital Transformation</li>
-          </ul>
-        </motion.div>
-      </div>
+      <motion.div
+        whileHover={{ scale: 1.02 }}
+        className="bg-gradient-to-tr from-gray-800/80 to-gray-900/70 border border-purple-500/40 rounded-2xl p-6 shadow-lg backdrop-blur-md transition duration-300"
+      >
+        <h3 className="text-lg font-semibold text-purple-400 mb-4">
+          Business & Strategy
+        </h3>
+        <ul className="list-disc ml-6 space-y-1 text-sm text-gray-200 text-left sm:text-justify">
+          <li>Structured Problem-Solving</li>
+          <li>Project Management</li>
+          <li>Strategy Consulting</li>
+          <li>Marketing (B2B & D2C)</li>
+          <li>Stakeholder Engagement</li>
+          <li>Communication & Negotiation</li>
+        </ul>
+      </motion.div>
     </div>
 
     {/* LANGUAGES SECTION */}
