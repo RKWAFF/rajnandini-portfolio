@@ -1,5 +1,5 @@
 # Personal Website using AI 
-Click on the link- https://www.rajnandini.dev/
+Click on the link- https://rajnandini-portfolio-ten.vercel.app/
 
 ## Overview
 This project is a personal portfolio website built as an experiment in “vibecoding” using Generative AI and Agentic AI tools such as ChatGPT and Claude.
